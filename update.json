@@ -1,0 +1,6 @@
+{
+  "version": "2.1.0",
+  "mandatory": true,
+  "download_url": "https://github.com/ngquangdepvcl50-png/yt2tiktok-studio/releases/latest/download/YT2TikTok-AI-Studio-Share.zip",
+  "changelog": "- Thêm hệ thống tự động bắt buộc cập nhật phiên bản mới\n- Hiển thị cột Sub kênh YouTube\n- Tích hợp VPN / tách luồng Proxy siêu tốc & báo quốc gia đăng qua Telegram"
+}
